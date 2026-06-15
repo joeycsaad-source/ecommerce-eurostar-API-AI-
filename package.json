@@ -1,0 +1,16 @@
+﻿{
+  "name": "ecommerce-eurostar-api",
+  "version": "1.0.0",
+  "description": "Express REST API for e-commerce with JWT auth and checkout",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["express", "rest", "jwt", "ecommerce"],
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
